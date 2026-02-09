@@ -1,0 +1,39 @@
+[submodule "aulas/01-introducao"]
+	path = aulas/01-introducao
+	url = git@github.com:ffelipeao/appAula1.git
+[submodule "aulas/02-componentes-exercicio"]
+	path = aulas/02-componentes-exercicio
+	url = git@github.com:ffelipeao/appExercicio1.git
+[submodule "aulas/03-formularios"]
+	path = aulas/03-formularios
+	url = git@github.com:ffelipeao/form.git
+[submodule "aulas/07-graficos"]
+	path = aulas/07-graficos
+	url = git@github.com:ffelipeao/appGrafico.git
+[submodule "projetos/loja-sqlite"]
+	path = projetos/loja-sqlite
+	url = git@github.com:ffelipeao/appLojaSQlite.git
+[submodule "projetos/produtos-firebase"]
+	path = projetos/produtos-firebase
+	url = git@github.com:ffelipeao/appProdFirebase.git
+[submodule "templates/expo-firebase-base"]
+	path = templates/expo-firebase-base
+	url = git@github.com:ffelipeao/appFirebase.git
+[submodule "templates/expo-login-firebase"]
+	path = templates/expo-login-firebase
+	url = git@github.com:ffelipeao/appLoginFirebase.git
+[submodule "templates/expo-login-firebase-simples"]
+	path = templates/expo-login-firebase-simples
+	url = git@github.com:ffelipeao/react-native-login.git
+[submodule "templates/expo-sqlite-base"]
+	path = templates/expo-sqlite-base
+	url = git@github.com:ffelipeao/appSQLite.git
+[submodule "templates/expo-navigation-base"]
+	path = templates/expo-navigation-base
+	url = https://github.com/ffelipeao/appMenuSimples.git
+[submodule "aulas/00-introducao-curso"]
+	path = aulas/00-introducao-curso
+	url = git@github.com:ffelipeao/appAula1.git
+[submodule "templates/expo-navigation-sqlite"]
+	path = templates/expo-navigation-sqlite
+	url = git@github.com:ffelipeao/appMenuSqlite.git
